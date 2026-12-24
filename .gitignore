@@ -29,3 +29,6 @@
 
 /src/dinodeck
 /src/dinodeck_mac
+
+# Sublime Workspace
+*.sublime-workspace
